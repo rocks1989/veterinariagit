@@ -1,0 +1,149 @@
+:root {
+  --verde-menta: #8FC9C3;
+  --verde-agua: #B8E0DB;
+  --durazno-pastel: #F4B0A8;
+  --blanco-rosado: #FAF6F5;
+  --azul-petroleo: #1F3A44;
+  --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.consulta-section{
+  width: min(1100px, 92%);
+  margin: 40px auto;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+}
+
+.consulta-titulo{
+  width: fit-content;
+  margin: 0 auto 28px;
+  padding: 14px 34px;
+  border: 2px solid var(--azul-petroleo);
+  background: rgba(250, 246, 245, .75);
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(31,58,68,.08);
+  backdrop-filter: blur(10px);
+}
+
+.consulta-grid{
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  grid-template-areas:
+    "form servicios"
+    "form contacto"
+    "boton boton";
+  gap: 28px;
+  align-items: start;
+}
+
+.glass-card{
+  background: rgba(250, 246, 245, .35);
+  border: 1px solid rgba(255,255,255,.45);
+  box-shadow: 0 12px 35px rgba(31,58,68,.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 22px;
+}
+
+.consulta-form{
+  grid-area: form;
+  padding: 34px 30px;
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.consulta-servicios{
+  grid-area: servicios;
+  padding: 28px 28px 24px;
+}
+
+.consulta-contacto{
+  grid-area: contacto;
+  padding: 24px 28px;
+  text-align: center;
+}
+
+.consulta-form h3,
+.consulta-servicios h3{
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.consulta-form label{
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.consulta-form input{
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid var(--azul-petroleo);
+  background: transparent;
+  padding: 10px 4px 8px;
+  outline: none;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+}
+
+.consulta-form input::placeholder{
+  color: rgba(31,58,68,.55);
+}
+
+.consulta-servicios ul{
+  margin: 10px 0 0 20px;
+  line-height: 1.9;
+  font-size: 1.02rem;
+}
+
+.consulta-contacto p{
+  margin: 6px 0;
+}
+
+.btn-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+
+
+.consulta-btn{
+  grid-area: boton;
+  align-self: center;
+  justify-self: center;
+  margin-top: 2px;
+  padding: 14px 34px;
+  border: 2px solid var(--azul-petroleo);
+  border-radius: 999px;
+  background: var(--blanco-rosado);
+  color: var(--azul-petroleo);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.consulta-btn:hover{
+  background: var(--verde-menta);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 860px){
+  .consulta-grid{
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "form"
+      "servicios"
+      "contacto"
+      "boton";
+  }
+
+  .consulta-form{
+    min-height: auto;
+  }
+}

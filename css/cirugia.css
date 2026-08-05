@@ -1,0 +1,196 @@
+:root {
+  --verde-menta: #8FC9C3;
+  --verde-agua: #B8E0DB;
+  --durazno-pastel: #F4B0A8;
+  --blanco-rosado: #FAF6F5;
+  --azul-petroleo: #1F3A44;
+  --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cirugia-section{
+  width: min(1280px, 94%);
+  margin: 32px auto;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+}
+
+.cirugia-titulo{
+  width: fit-content;
+  margin: 0 auto 22px;
+  padding: 12px 40px;
+  border: 2px solid var(--azul-petroleo);
+  background: rgba(250,246,245,.82);
+  border-radius: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(31,58,68,.10);
+  backdrop-filter: blur(12px);
+}
+
+.cirugia-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "tipos form"
+    "tipos extra"
+    "btn btn";
+  gap: 28px;
+  align-items: start;
+}
+
+.glass-card{
+  background: rgba(250, 246, 245, .30);
+  border: 1px solid rgba(255,255,255,.45);
+  box-shadow: 0 12px 35px rgba(31,58,68,.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 24px;
+  
+}
+
+.cirugia-tipos{ grid-area: tipos; padding: 30px; }
+.cirugia-form{ grid-area: form; padding: 30px; }
+.cirugia-extra{ grid-area: extra; padding: 26px 30px; }
+
+.tipo-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tipo-header h3,
+.cirugia-form h3,
+.cirugia-extra h3{
+  margin: 0;
+  text-align: center;
+}
+
+.dropdown-icon{
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--azul-petroleo);
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-size: .9rem;
+}
+
+.opciones-lista{
+  border: 2px solid var(--azul-petroleo);
+  overflow: hidden;
+
+}
+
+.opcion-item{
+  width: 100%;
+  padding: 28px 18px;
+  border: 0;
+  border-top: 2px solid var(--azul-petroleo);
+  background: rgba(250,246,245,.35);
+  color: var(--azul-petroleo);
+  font-family: var(--fuente-principal);
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.opcion-item:first-child{
+  border-top: 0;
+}
+
+.opcion-item:hover{
+  background: rgba(143,201,195,.25);
+}
+
+.cirugia-form{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  align-content: start;
+}
+
+.cirugia-form h3{
+  grid-column: 1 / -1;
+  margin-bottom: 6px;
+}
+
+.campo{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label{
+  font-weight: 600;
+}
+
+.campo input{
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid rgba(31,58,68,.85);
+  background: transparent;
+  padding: 10px 2px 8px;
+  outline: none;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+}
+
+.cirugia-extra p{
+  margin: 0 0 14px;
+}
+
+.cirugia-extra textarea{
+  width: 100%;
+  min-height: 90px;
+  resize: vertical;
+  border: 2px solid rgba(31,58,68,.55);
+  border-radius: 16px;
+  background: rgba(250,246,245,.38);
+  padding: 14px;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+  outline: none;
+}
+
+.cirugia-btn{
+  grid-area: btn;
+  justify-self: center;
+  padding: 16px 42px;
+  border: 2px solid var(--azul-petroleo);
+  border-radius: 999px;
+  background: var(--blanco-rosado);
+  color: var(--azul-petroleo);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.cirugia-btn:hover{
+  background: var(--verde-menta);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 980px){
+  .cirugia-grid{
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "tipos"
+      "form"
+      "extra"
+      "btn";
+  }
+}
+
+@media (max-width: 640px){
+  .cirugia-form{
+    grid-template-columns: 1fr;
+  }
+
+  .cirugia-titulo{
+    padding: 12px 24px;
+    font-size: 1.05rem;
+  }
+}

@@ -1,0 +1,111 @@
+:root {
+    --verde-menta: #8FC9C3;
+    --verde-agua: #B8E0DB;
+    --durazno-pastel: #F4B0A8;
+    --blanco-rosado: #FAF6F5;
+    --azul-petroleo: #1F3A44;
+    
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.banner {
+            width: 90%;
+            max-width: 1100px;
+            height: 800px;
+            margin: 0 auto;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.4); 
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            margin-bottom: 5em;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 40px;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .banner-header h1 {
+            letter-spacing: -0.005em;
+            margin-bottom: 8px;
+        }
+
+        .banner-header p {
+            color: #1d1d1f;
+            letter-spacing: 0.009em;
+            margin-bottom: 18px;
+        }
+
+        .banner-cta {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            font-size: 17px;
+            padding: 8px 16px;
+            border-radius: 980px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            font-weight: 400;
+        }
+
+        .btn-blue {
+            background-color: var(--verde-menta);
+            color: #ffffff;
+        }
+
+        .btn-blue:hover {
+            background-color: var(--azul-petroleo);
+            color: var(--blanco-rosado);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--azul-petroleo);
+            border: 1px solid var(--azul-petroleo);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--azul-petroleo);
+            color: #ffffff;
+        }
+
+        .banner-image-container {
+            width: 100%;
+            max-width: 750px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+
+        .banner-image-container img {
+            width: 50%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        @media (max-width: 768px) {
+            .banner {
+                height: auto;
+                padding-top: 40px;
+            }
+            .banner-header h1 {
+                font-size: 38px;
+            }
+            .banner-header p {
+                font-size: 18px;
+            }
+            .btn {
+                font-size: 15px;
+                padding: 6px 14px;
+            }
+        }

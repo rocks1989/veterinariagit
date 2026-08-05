@@ -1,0 +1,39 @@
+.site-footer{
+  width: 100%;
+  margin-top: auto;
+  background: #1F3A44;
+  color: #FAF6F5;
+  padding: 28px 0;
+  font-family: var(--fuente-principal);
+}
+
+.footer-grid{
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.footer-col{
+  padding: 10px 6px;
+}
+
+.footer-col h3{
+  margin: 0 0 12px;
+  color: #FAF6F5;
+}
+
+.footer-col p{
+  margin: 6px 0;
+  line-height: 1.6;
+  color: #FAF6F5;
+}
+
+@media (max-width: 768px){
+  .footer-grid{
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

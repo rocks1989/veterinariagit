@@ -1,0 +1,85 @@
+:root {
+  --verde-menta: #8FC9C3;
+  --verde-agua: #B8E0DB;
+  --durazno-pastel: #F4B0A8;
+  --blanco-rosado: #FAF6F5;
+  --azul-petroleo: #1F3A44;
+  --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tarjetas-section{
+  width: min(1180px, 94%);
+  margin: 32px auto;
+  font-family: var(--fuente-principal);
+  color: var(--azul-petroleo);
+}
+
+.tarjetas-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.glass-card-1{
+  background: rgba(250,246,245,.30);
+  border: 1px solid rgba(255,255,255,.5);
+  box-shadow: 0 14px 38px rgba(31,58,68,.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 24px;
+}
+
+.tarjeta-card-1{
+  position: relative;
+  min-height: 250px;
+  padding: 58px 22px 22px;
+  text-align: center;
+}
+
+.tarjeta-icon{
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  border: 3px solid var(--azul-petroleo);
+  background: var(--blanco-rosado);
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  font-weight: 700;
+  position: absolute;
+  top: -43px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 20px rgba(31,58,68,.10);
+}
+
+.tarjeta-icon img{
+  width: 50px;
+  height: 50px;
+}
+
+.tarjeta-texto{
+  margin-top: 8px;
+}
+
+.tarjeta-texto h3{
+  margin: 0 0 14px;
+  font-size: 1.4rem;
+}
+
+.tarjeta-texto p{
+  margin: 0;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+@media (max-width: 900px){
+  .tarjetas-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-card{
+    min-height: auto;
+  }
+}
